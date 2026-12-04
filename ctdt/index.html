@@ -68,17 +68,17 @@ button{cursor:pointer}
 :root{--k-dc:#8fe6f2;--k-qp:#ddd5ea;--k-nn:#f8cbe0;--k-cs:#fff27e;--k-cn:#8ee879;--k-tt:#d3b6c3}
 .wrap{overflow-x:auto;padding:0 max(3vw,14px) 18px;-webkit-overflow-scrolling:touch}
 .board{position:relative;min-width:1360px}
-.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));column-gap:12px;row-gap:10px;align-items:start;position:relative;z-index:1}
+.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));column-gap:12px;row-gap:10px;grid-template-rows:auto auto;grid-auto-rows:84px;align-items:stretch;position:relative;z-index:1}
 .yr{grid-row:1;text-align:center;font-size:13px;font-weight:700;color:var(--mute);border:2px solid #b7d4a8;border-bottom:0;border-radius:12px 12px 0 0;padding:4px 0 0;background:light-dark(#eef7ea,#1b2a1c)}
-.sem{grid-row:2;border:2px solid #b7d4a8;border-top:0;margin-top:-12px;padding:6px 8px 8px;background:light-dark(#eef7ea,#1b2a1c);text-align:center}
+.sem{grid-row:2;border:2px solid #b7d4a8;border-top:0;margin-top:-10px;padding:6px 8px 8px;background:light-dark(#eef7ea,#1b2a1c);text-align:center}
 .sem b{display:block;font-size:15px}
 .sem .tc{font-size:14px;white-space:nowrap}
 .sem .ok{color:#1e7b3a}.sem .bad{color:var(--warn);font-weight:700}
 .sem .tools{display:flex;gap:6px;justify-content:center;margin-top:4px}
 .sem .tools button{font-size:12px;padding:3px 8px;border-radius:6px;border:1px solid var(--line);background:var(--bg)}
-.cell{display:flex;flex-direction:column;gap:8px}
-.card{position:relative;border:1.6px solid #2b2f33;border-radius:6px;padding:6px 22px 6px 8px;text-align:center;color:#101418;font-size:13px;line-height:1.3;box-shadow:0 1px 0 #0002;height:78px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-.card:focus-within{height:auto;min-height:78px;overflow:visible}
+.cell{display:flex;flex-direction:column;min-height:0}
+.card{position:relative;border:1.6px solid #2b2f33;border-radius:6px;padding:6px 22px 6px 8px;text-align:center;color:#101418;font-size:13px;line-height:1.3;box-shadow:0 1px 0 #0002;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.card:focus-within{overflow:visible;z-index:3}
 .card.t-tc{border-style:dashed}.card.t-tn{border:1.8px dashed #c0392b;background:#fff!important}
 .k-dc{background:var(--k-dc)}.k-qp{background:var(--k-qp)}.k-nn{background:var(--k-nn)}.k-cs{background:var(--k-cs)}.k-cn{background:var(--k-cn)}.k-tt{background:var(--k-tt)}
 .nm{font-weight:600;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -89,7 +89,7 @@ button{cursor:pointer}
 [contenteditable]:focus{background:#fff;box-shadow:0 0 0 2px #2f6fed}
 .more{position:absolute;top:2px;right:2px;width:22px;height:22px;border:0;border-radius:4px;background:transparent;color:#101418;font-size:15px;line-height:1;padding:0}
 .more:hover{background:#0001}
-.grp{position:relative;border:1.5px solid #8a7a6a;border-radius:8px;background:light-dark(#f6e6d6,#3a2f26);padding:6px;display:flex;flex-direction:column;gap:6px}
+.grp{position:relative;border:1.5px solid #8a7a6a;border-radius:8px;background:light-dark(#f6e6d6,#3a2f26);padding:6px;display:flex;flex-direction:column;gap:6px;flex:1;min-height:0}
 .grp .gh{font-size:13px;font-weight:800;text-align:center;padding:0 20px;color:light-dark(#3a2f26,#f6e6d6)}
 .grp .more{color:inherit}
 .grp .add{font-size:12px;border:1px dashed #8a7a6a;background:transparent;border-radius:6px;padding:3px;color:light-dark(#3a2f26,#f6e6d6)}
@@ -214,11 +214,11 @@ function render(){
   const R=calc();let h='';
   for(let y=1;y<=4;y++)h+=`<div class="yr" style="grid-column:${2*y-1}/span 2">Năm thứ ${y}</div>`;
   for(let s=1;s<=8;s++){const tg=+m.targets?.[s]||0,sum=R.sem[s].sum;h+=`<div class="sem" style="grid-column:${s}"><b>Học kỳ ${s}</b><span class="tc ${tg&&tg!==sum?'bad':'ok'}">${sum} TC</span> <span class="tc" style="color:var(--mute)">/ KH <span data-f="target" data-sem="${s}"${ed()}>${tg}</span></span>${S.can?`<div class="tools"><button data-act="add" data-sem="${s}">+ HP</button><button data-act="addg" data-sem="${s}">+ Nhóm</button></div>`:''}</div>`}
-  const cells={};
-  const put=(s,r,o,html)=>{const k=s+'_'+r;(cells[k]=cells[k]||{s,r,items:[]}).items.push([o,html])};
-  for(const [id,c] of S.courses){if(c.group&&S.groups.has(c.group))continue;put(+c.sem||1,+c.row||1,+c.ord||0,cardHTML(id,c))}
-  for(const [gid,g] of S.groups)put(+g.sem||1,+g.row||1,-1,groupHTML(gid,g));
-  for(const k in cells){const c=cells[k];c.items.sort((a,b)=>a[0]-b[0]);h+=`<div class="cell" style="grid-column:${c.s};grid-row:${c.r+2}">${c.items.map(i=>i[1]).join('')}</div>`}
+  const cols={};
+  const put=(s,r,o,span,html)=>{(cols[s]=cols[s]||[]).push({r,o,span,html})};
+  for(const [id,c] of S.courses){if(c.group&&S.groups.has(c.group))continue;put(+c.sem||1,+c.row||1,+c.ord||0,1,cardHTML(id,c))}
+  for(const [gid,g] of S.groups)put(+g.sem||1,+g.row||1,-1,groupCourses(gid).length+1,groupHTML(gid,g));
+  for(const s in cols){let cur=1;cols[s].sort((a,b)=>(a.r-b.r)||(a.o-b.o));for(const it of cols[s]){const st=Math.max(it.r,cur);cur=st+it.span;h+=`<div class="cell" style="grid-column:${s};grid-row:${st+2}/span ${it.span}">${it.html}</div>`}}
   grid.innerHTML=h;grid.classList.toggle('ro',!S.can);
   renderStats(R);
   }
