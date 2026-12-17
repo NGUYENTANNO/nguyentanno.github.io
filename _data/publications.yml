@@ -1,6 +1,159 @@
-- title: Efficient Sensorless Speed Estimation of Electrical Servo Drives Using a Full-Order Nonsingular Terminal Sliding Mode Observer
-  authors: ""
-  venue: Mathematical Problems in Engineering
+- title: "Effects of loading angle and build direction on the tensile behavior of WAAM steel produced with ER70S-6 welding wire"
+  authors: "Nguyen Thien Nhut, <strong>Nguyen Tan No</strong>, Cao Le Anh Kiet, Nguyen Van Cuong"
+  venue: "Teknomekanik"
+  details: "2026"
+  pillar: ""
+  status: ""
+  keywords:
+    - WAAM
+    - Additive manufacturing
+    - Mechanical anisotropy
+  link: https://doi.org/10.24036/teknomekanik.v9i3.57472
+  abstract: ""
+  bibtex: ""
+- title: "Design, dynamic analysis, and experimental evaluation of a robotic surveillance capsule for gastric inspection"
+  authors: "Nguyen Minh Trieu, <strong>Nguyen Tan No</strong>, Nguyen Truong Thinh"
+  venue: "Mechanics Based Design of Structures and Machines"
+  details: "2026"
+  pillar: robotics
+  status: ""
+  keywords:
+    - Capsule robot
+    - Dynamic analysis
+    - Gastric inspection
+  link: https://doi.org/10.1080/15397734.2026.2760498
+  abstract: ""
+  bibtex: ""
+- title: "Higher-Order PID-Nested Nonsingular Terminal Sliding Mode Control for Induction Motor Speed Servo Systems"
+  authors: "Nguyen Minh Trieu, <strong>Nguyen Tan No</strong>, Truong Nguyen Vu, Nguyen Truong Thinh"
+  venue: "Actuators"
+  details: "2025"
+  pillar: motion
+  status: ""
+  keywords:
+    - Terminal sliding mode
+    - Induction motor
+    - Servo drives
+  link: https://doi.org/10.3390/act14120580
+  abstract: ""
+  bibtex: ""
+- title: "SO SÁNH BỘ ĐIỀU KHIỂN GA-PID VÀ FUZZY-PID ÁP DỤNG CHO HỆ THỐNG ỔN ĐỊNH MỨC CHẤT LỎNG"
+  authors: "Lê Minh Thành, <strong>Nguyễn Tấn Nó</strong>, Lương Hoài Thương, Lê Tiến Đạt, Nguyễn Chí Ngôn"
+  venue: "TNU Journal of Science and Technology"
+  details: "2025"
+  pillar: iot
+  status: ""
+  keywords:
+    - GA-PID
+    - Fuzzy-PID
+    - Liquid level control
+  link: https://doi.org/10.34238/tnu-jst.12688
+  abstract: ""
+  bibtex: ""
+- title: "A Sliding Mode Control Algorithm Applied to Balance the User When the Robot Moves on the Staircase of Building"
+  authors: "Duong Tan Dat, Le Hong Ky, <strong>Nguyen Tan No</strong>"
+  venue: "Lecture Notes in Mechanical Engineering (book chapter)"
+  details: "2025"
+  pillar: robotics
+  status: ""
+  keywords:
+    - Sliding mode control
+    - Stair-climbing robot
+  link: https://doi.org/10.1007/978-3-031-96126-7_10
+  abstract: ""
+  bibtex: ""
+- title: "Chattering-Free PID-Nested Nonsingular Terminal Sliding Mode Controller Design for Electrical Servo Drives"
+  authors: "Nguyen Minh Trieu, <strong>Nguyen Tan No</strong>, Truong Nguyen Vu, Nguyen Truong Thinh"
+  venue: "Mathematics"
+  details: "2025"
+  pillar: motion
+  status: ""
+  keywords:
+    - Terminal sliding mode
+    - Chattering-free control
+    - Servo drives
+  link: https://doi.org/10.3390/math13071197
+  abstract: ""
+  bibtex: ""
+- title: "Modeling and Control of a Coaxial Parallel Spherical Mechanism"
+  authors: "<strong>Nguyen Tan No</strong>, Le Hong Ky, Duong Tan Dat"
+  venue: "WSEAS Transactions on Systems and Control"
+  details: "2024"
+  pillar: robotics
+  status: ""
+  keywords:
+    - Spherical parallel mechanism
+    - High-order sliding mode
+    - TMS320F28379D
+  link: https://doi.org/10.37394/23203.2024.19.39
+  abstract: ""
+  bibtex: ""
+- title: "SO SÁNH HIỆU QUẢ CÁC BỘ VI ĐIỀU KHIỂN TRONG ỨNG DỤNG ĐIỀU CHỈNH TỐC ĐỘ ĐỘNG CƠ DC SỬ DỤNG GIẢI THUẬT TRƯỢT BẬC CAO VỚI MẶT TRƯỢT PHI TUYẾN"
+  authors: "<strong>Nguyễn Tấn Nó</strong>, Mai Nhật Thiên"
+  venue: "TNU Journal of Science and Technology"
+  details: "2024"
+  pillar: iot
+  status: ""
+  keywords:
+    - Microcontrollers
+    - DC motor speed control
+    - High-order sliding mode
+  link: https://doi.org/10.34238/tnu-jst.11547
+  abstract: ""
+  bibtex: ""
+- title: "Analytical Solution for Finite-Time Convergence Analysis of Higher Order Terminal Sliding Mode Manifold"
+  authors: "Nguyen-Vu Truong, <strong>Tan-No Nguyen</strong>, Thanh-Binh Pham, Ngoc-Tuan Cao Tran, Van-Trong Hoang, Yong Feng"
+  venue: "2024 13th International Conference on Control, Automation and Information Sciences (ICCAIS)"
+  details: "2024"
+  pillar: motion
+  status: ""
+  keywords:
+    - Terminal sliding mode
+    - Finite-time convergence
+  link: https://doi.org/10.1109/iccais63750.2024.10814602
+  abstract: ""
+  bibtex: ""
+- title: "PID Nested Higher Order Nonsingular Terminal Sliding Mode Observer for Speed Estimation in PMSM Servo Drive"
+  authors: "Nguyen-Vu Truong, <strong>Tan-No Nguyen</strong>, Thanh-Binh Pham, Ngoc-Tuan Cao Tran, Hieu Duc Tran, Yong Feng"
+  venue: "2024 13th International Conference on Control, Automation and Information Sciences (ICCAIS)"
+  details: "2024"
+  pillar: motion
+  status: ""
+  keywords:
+    - Sliding mode observer
+    - PMSM
+    - Sensorless control
+  link: https://doi.org/10.1109/iccais63750.2024.10814193
+  abstract: ""
+  bibtex: ""
+- title: "Second-Order Terminal Sliding Mode Control for Trajectory Tracking of a Differential Drive Robot"
+  authors: "Tuan Ngoc Tran Cao, Binh Thanh Pham, <strong>No Tan Nguyen</strong>, Duc-Lung Vu, Nguyen-Vu Truong"
+  venue: "Mathematics"
+  details: "2024"
+  pillar: robotics
+  status: ""
+  keywords:
+    - Terminal sliding mode
+    - Mobile robots
+    - Trajectory tracking
+  link: https://doi.org/10.3390/math12172657
+  abstract: ""
+  bibtex: ""
+- title: "Second Order Terminal Sliding Mode Control for Trajectory-Tracking of a Differential Drive Robot"
+  authors: "Ngoc-Tuan Tran Cao, Thanh-Binh Pham, <strong>Tan-No Nguyen</strong>, Duc-Lung Vu, Nguyen-Vu Truong"
+  venue: "Preprints.org"
+  details: "2024"
+  pillar: robotics
+  status: "Preprint"
+  keywords:
+    - Terminal sliding mode
+    - Mobile robots
+  link: https://doi.org/10.20944/preprints202405.1761.v1
+  abstract: ""
+  bibtex: ""
+- title: "Efficient Sensorless Speed Estimation of Electrical Servo Drives Using a Full-Order Nonsingular Terminal Sliding Mode Observer"
+  authors: "<strong>Tan-No Nguyen</strong>, Thanh-Binh Pham, Van-Trong Hoang, Tan-Tien Nguyen, Viet-Long Nguyen, Nguyen-Vu Truong"
+  venue: "Mathematical Problems in Engineering"
   details: "2021"
   pillar: motion
   status: ""
@@ -9,5 +162,17 @@
     - Sliding mode observer
     - Servo drives
   link: https://doi.org/10.1155/2021/8175848
+  abstract: ""
+  bibtex: ""
+- title: "Robust Adaptive Output Feedback Control for a Class of Underactuated Aerial Vehicles with Input and Output Constraints"
+  authors: "Trong-Toan Tran, <strong>Tan-No Nguyen</strong>, Duc-Duy Nguyen, Viet-Long Nguyen, Nguyen-Vu Truong"
+  venue: "Mathematical Problems in Engineering"
+  details: "2020"
+  pillar: robotics
+  status: ""
+  keywords:
+    - Adaptive control
+    - Underactuated aerial vehicles
+  link: https://doi.org/10.1155/2020/7193136
   abstract: ""
   bibtex: ""
